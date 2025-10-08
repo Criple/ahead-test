@@ -2,7 +2,7 @@
     Как запустить: <br />
     <ol>
         <li>composer install</li>
-        <li>npm run dev( npm версии >= 16 )</li>
+        <li>npm run dev( node версии >= 16 )</li>
         <li>Прописать доступы к БД в .env</li>
         <li>Запустить миграции php artisan migrate:fresh --seed</li>
         <li>Запустить сервер php artisan serve</li>
