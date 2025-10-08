@@ -7,6 +7,7 @@
         <li>Запустить миграции php artisan migrate:fresh --seed</li>
         <li>Запустить сервер php artisan serve</li>
         <li>Можно работать на http://127.0.0.1</li>
+        <li>Войти можно по данным: Login - test@example.com Pass - 123</li>
     </ol>
 </p>
 
